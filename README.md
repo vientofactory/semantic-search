@@ -245,6 +245,12 @@ Compose 헬스체크는 HTTP 응답을 읽지 못하거나 `failed` 상태일 �
 
 의존성을 변경했다면 테스트를 통과한 뒤 `.venv/bin/pip freeze > requirements.lock`으로 고정본을 갱신합니다. 로컬 설치는 `requirements.txt`, Docker 빌드는 `requirements.lock`을 사용합니다.
 
+## 관련 문서
+
+- [검색 우선순위 평가](docs/search-priority-evaluation.md): 검색 경로와 순위 비교의 설계·평가 근거.
+- [관련도 평가](docs/relevance-evaluation.md): 관련도 분류와 품질 평가의 기준·한계.
+- [질의 인코더 shadow 검증](docs/query-encoder-shadow.md): 운영 검색과 분리한 비교 실행 안내.
+
 ## 코드 구조
 
 - `lawcast_semantic/`: 데이터 읽기, 전처리·청킹, 임베딩, 인덱싱, 검색, 증분 갱신 라이브러리.
